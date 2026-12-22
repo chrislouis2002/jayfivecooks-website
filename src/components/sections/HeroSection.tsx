@@ -131,7 +131,7 @@ export function HeroSection() {
 
             <div className="border-r border-white/15 px-2 text-center sm:px-6">
               <h3 className="font-serif text-lg leading-tight text-[#efb2ca] sm:text-3xl">
-                7-day learning path
+                instant access
               </h3>
               <p className="mt-4 text-[9px] leading-5 tracking-[0.12em] text-[#bdb0b8] sm:text-xs">
                 STRUCTURED LEARNING

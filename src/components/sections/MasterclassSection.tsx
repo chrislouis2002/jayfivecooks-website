@@ -7,7 +7,8 @@ import Image from "next/image";
 const learningOutcomes = [
   "Create stunning AI videos using free and paid tools",
   "Produce advanced cinematic AI content",
-  "Edit professional-quality videos",
+  "Edit professional and high quality videos",
+  "Photo editing and retouching for digital products",
   "Create your own digital course from scratch",
   "Develop digital products and learn how to monetize them",
 ];
@@ -90,7 +91,7 @@ export default function MasterclassSection() {
 
           {/* Benefits */}
           <div className="mt-8 flex flex-wrap gap-x-5 gap-y-3 border-t border-white/15 pt-6 text-[10px] font-semibold uppercase tracking-wider text-[#F4A9CF] sm:text-xs">
-            <span>7-Day Learning Path</span>
+            <span>Instant Access</span>
             <span>Lifetime Access</span>
             <span>Beginner Friendly</span>
           </div>
